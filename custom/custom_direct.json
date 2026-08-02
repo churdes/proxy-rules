@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "20200325.xyz",
+        "20241015.xyz",
+        "900406.xyz",
+        "chats.li",
+        "jd.com",
+        "music.163.com",
+        "jcloud.com",
+        "jinghai.cloudns.org",
+        "okx.com",
+        "alikunlun.com",
+        "docker.1panel.live",
+        "jddb.com",
+        "beijing.edu.kg",
+        "linux.do",
+        "linuxdo.org",
+        "tokenlive.net",
+        "tokenlive.store"
+      ]
+    }
+  ]
+}

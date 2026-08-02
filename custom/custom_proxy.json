@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bing.com",
+        "global.market.xiaomi.com",
+        "ip.istatmenus.app",
+        "x10hosting.com",
+        "jetbrains.com",
+        "linkedin.cn",
+        "linkedin.com",
+        "ip.sb",
+        "myip.com",
+        "gumroad.com",
+        "defcad.com",
+        "odysee.com",
+        "longbridge.com",
+        "longportapp.com",
+        "longbridgeapp.com",
+        "tabbit.ai",
+        "pbkrs.com",
+        "lbkrs.com",
+        "cdngslb.com"
+      ]
+    }
+  ]
+}
